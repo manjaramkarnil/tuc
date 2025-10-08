@@ -1,6 +1,7 @@
 import { Component, inject, OnInit } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { PostService } from '../../service/post.service';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-form',
@@ -11,6 +12,7 @@ export class FormComponent implements OnInit {
    
   PostForm !: FormGroup;
   private _postserv = inject(PostService)
+  private _router = inject(Router)
 
   constructor( private fb : FormBuilder ) {
    this.creatform()
@@ -44,6 +46,7 @@ export class FormComponent implements OnInit {
       this._postserv.Addpost(val)
       .subscribe(res=>{
         console.log(res);
+        this._router.navigate([''])
         
       })
       
