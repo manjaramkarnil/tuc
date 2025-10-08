@@ -1,0 +1,65 @@
+<div class="row mt-4">
+  <div class="col-md-8 offset-2">
+    <form  [formGroup]="PostForm" (ngSubmit)="Onform()">
+    <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" formControlName="name" class="form-control">
+    </div>
+
+      <div class="form-group">
+        <label for="lname">LastName</label>
+        <input type="text" formControlName="lname" class="form-control">
+    </div>
+
+      <div class="form-group">
+        <label for="villege">city</label>
+        <input type="text" formControlName="villege" class="form-control">
+    </div>
+
+      <div class="form-group">
+        <label for="education">Education</label>
+        <input type="text" formControlName="education" class="form-control">
+    </div>
+
+      <div class="form-group">
+        <label for="img">Img</label>
+        <input type="text"  (change)="OnfileChange($event)" formControlName="img" class="form-control">
+    </div>
+
+      <div class="form-group">
+        <label for="lpa">Lpa</label>
+        <input type="text" formControlName="lpa" class="form-control">
+    </div>
+
+      <div class="form-group">
+        <label for="linkdin">LinkDin</label>
+        <input type="text" formControlName="LinkDin" class="form-control">
+    </div>
+
+      <div class="form-group">                                     
+        <label for="email">Email</label>
+        <input type="text" formControlName="email" class="form-control">
+    </div>
+
+      <div class="form-group">
+        <label for="office">office</label>
+        <input type="text" formArrayName="office" class="form-control">
+    </div>
+
+      <div class="form-group">
+        <label for="work">Work</label>
+        <input type="text" formControlName="work" class="form-control">
+    </div>
+
+     <div class="form-group">
+        <label for="position">Position</label>
+        <input type="text" formControlName="position" class="form-control">
+    </div>
+
+    <button class="btn btn-danger" type="submit">Add Student</button>
+
+</form>
+
+
+  </div>
+</div>

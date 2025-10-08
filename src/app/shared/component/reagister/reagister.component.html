@@ -1,0 +1,59 @@
+<div class="container">
+  <div class="row justify-content-center align-items-center min-vh-100">
+    <!-- Image Column -->
+    <div class="col-12 col-md-7 text-center mb-3 mb-md-0">
+      <img 
+       src="https://play-lh.googleusercontent.com/l7d7u08rPchIu2gwxfl2-DMK5JciocDc1YSLRxOEjrDClMNsPTccnoY9QT7IWhmhd4A" alt=""
+        class="img-fluid rounded"
+      >
+    </div>
+
+    <!-- Form Column -->
+    <div class="col-12 col-md-5">
+     <form [formGroup]="registation" (ngSubmit)="Onform()">
+  <!-- Name Field -->
+  <mat-form-field appearance="outline" class="w-100 mb-3">
+    <mat-label>Name</mat-label>
+    <input matInput placeholder="Enter your name" formControlName="Name">
+    <mat-error *ngIf="registation.get('Name')?.hasError('required')">
+      Name is required
+    </mat-error>
+  </mat-form-field>
+
+  <!-- Email Field -->
+  <mat-form-field appearance="outline" class="w-100 mb-3">
+    <mat-label>Email</mat-label>
+    <input matInput placeholder="Enter your email" formControlName="Email" type="email">
+    <mat-error *ngIf="registation.get('Email')?.hasError('required')">
+      Email is required
+    </mat-error>
+    <mat-error *ngIf="registation.get('Email')?.hasError('email')">
+      Please enter a valid email
+    </mat-error>
+  </mat-form-field>
+
+  <!-- Contact Field -->
+  <mat-form-field appearance="outline" class="w-100 mb-3">
+    <mat-label>Contact</mat-label>
+    <input matInput placeholder="Enter your contact number" formControlName="contact" type="tel">
+    <mat-error *ngIf="registation.get('contact')?.hasError('required')">
+
+   </mat-error>
+ </mat-form-field>
+  <mat-form-field class="w-100">
+    <mat-label>Select</mat-label>
+    <mat-select formControlName="Education">
+        <mat-option value="BA">BA </mat-option>
+        <mat-option value="Bcom"> Bcom</mat-option>
+        <mat-option value="Bsc">Bsc </mat-option>
+        <mat-option value="BE"> BE</mat-option>
+    </mat-select>
+    <mat-error>
+        category selecet
+    </mat-error>
+</mat-form-field>
+  <button mat-raised-button color="primary" type="submit" >Save</button>
+</form>
+</div>
+</div></div>
+

@@ -1,0 +1,22 @@
+
+<div class="row">
+    <div class="col-12">
+        <div  class="ml-4">
+            	<mat-icon>clear</mat-icon>
+        </div>
+    </div>
+</div>
+
+
+<mat-card class="mat-elevation-z7 mb-1">
+<h2 class="text-center text-danger">{{courseData.title}}</h2>
+<p class="mb-2 text-center">{{courseData.description}}</p>
+</mat-card>
+
+<h2 class="mt-3 text-center"> Dueration :  {{courseData.duration}}</h2>
+<h3 class="mb-2 text-center">category : {{courseData.category}}</h3>
+<h2 class="mt-3" [ngClass]="{
+    'low' : courseData.rating > 2,
+    'medium' : courseData.rating >2 && courseData.rating <=4,
+    'high' : courseData.rating > 4
+}">{{courseData.rating}}</h2>

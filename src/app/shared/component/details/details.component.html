@@ -1,0 +1,25 @@
+<div class="row">
+    <div class="col-12">
+        <mat-icon (click)="Matdilogclose()" class="d-flex justify-content-end mt-3 me-3">close</mat-icon></div>
+</div>
+<div class="row">
+    <div class="col-6 mb-4">
+<mat-card>
+  <div> Name : <h4>{{_Istd.name}}</h4></div>
+  <div> Last Name : {{_Istd.lname}}</div>
+    <div> Email : {{_Istd.email}}</div>  
+    <div>Education : {{_Istd.education}}</div>
+    <div>LPA : {{_Istd.lpa}}</div>
+    <div>Office : {{_Istd.office}}</div>
+    <div>position : {{_Istd.position}}</div>
+
+
+</mat-card>
+    </div>
+    <div class="col-6">
+        <div >
+            <img [src]="_Istd.img" alt="">
+        </div>
+
+    </div>
+</div>

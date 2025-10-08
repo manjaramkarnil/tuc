@@ -3,7 +3,10 @@
 // The list of file replacements can be found in `angular.json`.
 
 export const environment = {
-  production: false
+  production: false,
+   baseUrl : 'https://tuc-the-ultimate-coders-default-rtdb.asia-southeast1.firebasedatabase.app',
+   courseUrl  : `https://angularpost-3fb73-default-rtdb.firebaseio.com`
+  
 };
 
 /*

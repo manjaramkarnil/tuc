@@ -1,0 +1,41 @@
+<div class="container mt-5">
+  <div class="row">
+    <div class="col-md-4 mb-4" *ngFor="let student of StdArr">
+      <div class="card shadow-lg border-0 text-center p-4">
+
+        <!-- Title -->
+        <h6 class="text-warning fw-bold"><img
+            src="https://play-lh.googleusercontent.com/l7d7u08rPchIu2gwxfl2-DMK5JciocDc1YSLRxOEjrDClMNsPTccnoY9QT7IWhmhd4A"
+            class="tuc-logo" alt=""></h6>
+
+        <!-- Name -->
+        <h2 class="fw-bold text-primary">{{student.name}} Placed</h2>
+
+        <!-- Profile Image -->
+        <div class="d-flex justify-content-center my-3">
+          <img [src]="student.img" alt="{{student.lpa}}" class="rounded-circle border border-3 border-white shadow"
+            style="width:150px; height:150px; object-fit:cover;">
+        </div>
+
+        <!-- Competition -->
+        <h6 class="text-warning fw-bold">Angular Devoper</h6>
+
+        <!-- Rank -->
+        <h2 class="fw-bold text-dark">
+          <h5>{{student.name}}</h5> {{student.lname}}
+        </h2>
+
+        <!-- Award -->
+        <span class="badge bg-warning text-dark fs-6 px-3 py-2 mb-2">
+          {{student.lpa}}
+        </span>
+
+        <!-- Score -->
+        <p class="text-muted mt-2">
+          <button class="btn btn-primary" (click)="Ondetail(student)">Detail</button>
+        </p>
+
+      </div>
+    </div>
+  </div>
+</div>

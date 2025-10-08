@@ -1,0 +1,12 @@
+
+<div class="row mt-4">
+    <div class="col-6 offset-3">
+<mat-tab-group>
+  <mat-tab label="Begginers"> <app-cours-card [getcourse]="card" *ngFor="let card of Beginnercourse$ | async"></app-cours-card> </mat-tab>
+  <mat-tab label="Advancedcourse"> <app-cours-card [getcourse]="card" *ngFor="let card of Advancedcourse$ | async" ></app-cours-card> </mat-tab>
+ 
+</mat-tab-group>
+
+    </div>
+  
+</div>
